@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <div class="w-[300px] h-[500px] border-2 border-black rounded-[5px] mx-auto my-5">
+    <header>
+      <div class="flex justify-center items-center">
+        <span id="dateTxt" class="text-[rgb(180,10,10)] text-[1rem] border-b border-black w-full h-[50px] text-center">
+          
+        </span>
+      </div>
+    </header>
+
+    <main>
+      <div id="notesWrapper" class="h-[400px] border-b border-black overflow-auto">
+
+      </div>
+    </main>
+
+    <footer>
+      <div class="flex justify-between items-center px-[5px] h-[45px]">
+        <input type="text" id="inputNote" class="w-[200px] h-[40px] border border-black pl-[5px]" placeholder="Insert note">
+        <button type="button" id="addNoteBtn" class="w-[50px] h-[40px] border rounded-full">+</button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="./main.js"></script>
+  
+</body>
+</html>

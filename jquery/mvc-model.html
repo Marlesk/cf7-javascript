@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <p id="cf">Hello Coding Factory</p>
+
+  <button id="changeBgBtn">Click to change background </button> 
+  <button id="changeColorBtn">Click to change color</button>
+   
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+
+  <script>
+    let color = undefined
+    let bgColor = undefined
+
+    $(document).ready(function() {
+      $('#changeBgBtn').on('click',function() {
+        onBgBtnClicked()
+      })
+  
+      $('#changeColorBtn').on('click',function() {
+        onColorBtnClicked()
+      })
+
+      })
+
+    function onColorBtnClicked() {
+      color = 'red'
+      changeColor('#cf',color)
+    }
+
+    function onBgBtnClicked() {
+      bgColor = 'green'
+      changeBg('body',bgColor)
+    }
+
+    function changeColor(el, color) {
+      $(el).css({'color': color})
+    }
+
+    function changeBg(el, bgColor) {
+      $(el).css({'background-color': bgColor})
+    }
+
+
+  </script>
+</body>
+</html>

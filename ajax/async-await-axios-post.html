@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="https://cdn.jsdelivr.net/npm/axios@1.8.3/dist/axios.min.js"></script>
+</head>
+<body>
+  <button id="btn">Click me to post data</button>
+  <p id="output"></p>
+
+  <script>
+    document.getElementById('btn').addEventListener('click', async() => {
+      try {
+        const postData = {
+          title: "CF",
+          body: "Coding Factory",
+          userId: 1
+        }
+        let response = await axios.post("https://jsonplaceholder.typicode.com/posts",postData)
+        document.getElementById('output').innerHTML = `<b>Post created with ID:</b> ${response.data.id}`
+      } catch(error) {
+        console.error('Axios error', error)
+        document.getElementById('output').innerHTML = 'Error posting data'
+      }
+    })
+  </script>
+</html>

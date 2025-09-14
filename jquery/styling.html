@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+  .container{
+    width:80%;
+    border: 1px solid black;
+    margin: 0 auto;
+  }
+
+  .cf-text {
+    color: red;
+  }
+</style>
+</head>
+
+<body>
+
+  <h1></h1>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+
+  <script>
+    $(function(){
+      sayHelloCF()
+    })
+
+    const sayHelloCF = () => {
+      $('<div class = "container">').appendTo('body')
+      $('<p class = "cf-text">Hello Coding Factory</p>').appendTo('.container')
+      $('.cftext').css({'color':'red'})
+      $('.container').css({'background-color':'yellow', 'border':'2px solid black','text-align':'center'})
+    } 
+    
+    $(function sayHello() {
+      $('h1').html('Hello Coding Factory')
+    })
+  </script>
+</body>
+</html>

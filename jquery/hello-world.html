@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>j-Query</title>
+</head>
+<body>
+  <div id="root">
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+  <script> 
+    $(function() {
+      sayHello()
+      sayHey()
+      sayHey2()
+      sayHey3()
+    })
+
+    const sayHello = () => $('#root').text('Hello CF')
+    const sayHey = () => {
+      const p = $('<p></p>')
+      p.html('Hey Coding Factory')
+      $('body').append(p)
+    }
+
+    const sayHey2 = () => $('body').append($('<p>Hey Code</p>'))
+
+    const sayHey3 = () => $('<p>Hey Coding</p>').appendTo('body')
+      
+  </script>
+
+</body>
+</html>
